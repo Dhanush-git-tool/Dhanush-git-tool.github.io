@@ -1,0 +1,315 @@
+[
+    {
+        "Filter_id":1001,
+        "Products":[
+                        {
+                            "product_id":10,
+                            "product_name":"Samsung S26 Ultra",
+                            "Imgsrc":"product-images/smartphones/samsung ultra26.jpg",
+                            "price":123000
+                        },
+                        {
+                            "product_id":11,
+                            "product_name":"iphone 18",
+                            "Imgsrc":"product-images/smartphones/iphone 18 pro.jpg",
+                            "price":144000
+                        },
+                        {
+                            "product_id":12,
+                            "product_name":"Samsung s25",
+                            "Imgsrc":"product-images/smartphones/phone s25.jpg",
+                            "price":66000
+                        },
+                        {
+                            "product_id":13,
+                            "product_name":"iphone air",
+                            "Imgsrc":"product-images/smartphones/iphone air.jpg",
+                            "price":94000
+                        },
+                        {
+                            "product_id":14,
+                            "product_name":"Google pixel",
+                            "Imgsrc":"product-images/smartphones/pixel phone.jpg",
+                            "price":98000
+                        },
+                        {
+                            "product_id":15,
+                            "product_name":"Nothing phone",
+                            "Imgsrc":"product-images/smartphones/nothing phone.jpg",
+                            "price":68000
+
+                        },
+                        {
+                            "product_id":16,
+                            "product_name":"vivo phone",
+                            "Imgsrc":"product-images/smartphones/vivo.jpg",
+                            "price":58000
+
+                        },
+                        {
+                            "product_id":17,
+                            "product_name":"Samsung s11 tablet",
+                            "Imgsrc":"product-images/smartphones/samsung s11 tab.jpg",
+                            "price":48000
+                        },
+                        {
+                            "product_id":18,
+                            "product_name":"ipad m4",
+                            "Imgsrc":"product-images/smartphones/ipad m4.jpg",
+                            "price":48000
+                        }
+                    
+                    ]
+    },
+    
+    {
+        "Filter_id":1002,
+        "Products":[
+                    {
+                        "product_id":19,
+                        "product_name":"Lenovo LOQ",
+                        "Imgsrc":"product-images/Laptop/lenovo loq.jpg",
+                        "price":93000
+                    },
+                    {
+                        "product_id":20,
+                        "product_name":"HP Victus",
+                        "Imgsrc":"product-images/Laptop/hp victus.jpg",
+                        "price":76000
+                    },
+                    {
+                        "product_id":21,
+                        "product_name":"Dell Longitude",
+                        "Imgsrc":"product-images/Laptop/dell logitude.jpg",
+                        "price":87000
+                    },
+                    {
+                        "product_id":22,
+                        "product_name":"Aser",
+                        "Imgsrc":"product-images/Laptop/aser.jpg",
+                        "price":67000
+                    },
+                    {
+                        "product_id":23,
+                        "product_name":"Asus tuf f16",
+                        "Imgsrc":"product-images/Laptop/asus.jpg",
+                        "price":81000
+                    }, 
+                    {
+                        "product_id":24,
+                        "product_name":"mac book",
+                        "Imgsrc":"product-images/Laptop/mac book.jpg",
+                        "price":143000
+                    }                     
+
+        ]   
+        
+    },
+    {
+        "Filter_id":1003,
+        "Products":[
+            {
+              "product_id":25,
+              "product_name":"Single-door Fridge",
+              "Imgsrc":"product-images/Appliance/single-door fridge.jpg",
+              "price":27000
+            },
+            {
+                "product_id":26,
+                "product_name":"Double-door Fridge",
+                "Imgsrc":"product-images/Appliance/doubledoor fridge.jpg",
+                "price":67000
+            },
+            {
+                "product_id":27,
+                "product_name":"Samsung TV 50-inch",
+                "Imgsrc":"product-images/Appliance/samsung-tv-50inch.jpg",
+                "price":60000
+            },
+            {
+                "product_id":28,
+                "product_name":"Samsung TV 55-inch",
+                "Imgsrc":"product-images/Appliance/samsung-tv-55inch.jpg",
+                "price":76999
+            },
+            {
+                "product_id":29,
+                "product_name":"LG TV 45-inch",
+                "Imgsrc":"product-images/Appliance/LG-tv-45inch.jpg",
+                "price":55399
+            },
+            {
+                "product_id":30,
+                "product_name":"LG TV 50-inch",
+                "Imgsrc":"product-images/Appliance/LG-tv-50inch.jpg",
+                "price":67999
+            },
+            {
+                "product_id":31,
+                "product_name":"BlueStar AC 1.5ton",
+                "Imgsrc":"product-images/Appliance/Bluestar 1.5ton ac.jpg",
+                "price":45000
+            },
+            {
+                "product_id":32,
+                "product_name":"BlueStar AC 1ton",
+                "Imgsrc":"product-images/Appliance/Bluestar 1ton ac.jpg",
+                "price":33000
+            },
+            {
+                "product_id":33,
+                "product_name":"Vaccum cleaner",
+                "Imgsrc":"product-images/Appliance/Vaccum cleaner.avif",
+                "price":12000
+            }
+
+
+        ]
+    },
+    {
+        "Filter_id":1004,
+        "Products":[
+            {
+                "product_id":34,
+                "product_name":"US Polo T-shirt",
+                "Imgsrc":"product-images/Mens wear/US Polo T-shirt.jpg",
+                "price":499
+            },
+            {
+                "product_id":35,
+                "product_name":"TeamSprit T-shirt",
+                "Imgsrc":"product-images/Mens wear/TeamSprit T-shirt.jpg",
+                "price":399
+            },
+            {
+                "product_id":36,
+                "product_name":"Netplay shirt(White)",
+                "Imgsrc":"product-images/Mens wear/Netplay shirt(White).avif",
+                "price":1299
+            },
+            {
+                "product_id":37,
+                "product_name":"NetPlay shirt(Red)",
+                "Imgsrc":"product-images/Mens wear/red shirt.jpg",
+                "price":1399
+            },
+            {
+                "product_id":38,
+                "product_name":"Adidas shoe(white-black)",
+                "Imgsrc":"product-images/Mens wear/addidas shoe.jpg",
+                "price":4999
+            },
+            {
+                "product_id":39,
+                "product_name":"Nike shoe",
+                "Imgsrc":"product-images/Mens wear/Nike shoe.jpg",
+                "price":3000
+            },
+            {
+                "product_id":40,
+                "product_name":"Jacket",
+                "Imgsrc":"product-images/Mens wear/jacket.jpg",
+                "price":2399
+            },
+             {
+                "product_id":41,
+                "product_name":"Bracelet",
+                "Imgsrc":"product-images/Mens wear/Bracelet.jpg",
+                "price":499
+            },
+            {
+                "product_id":42,
+                "product_name":"Fossil watch",
+                "Imgsrc":"product-images/Mens wear/Fossil watch.jpg",
+                "price":14900
+            }
+
+        ]
+    },
+    {
+        "Filter_id":1005,
+        "Products":[
+            {
+                "product_id":43,
+                "product_name":"Chain",
+                "Imgsrc":"product-images/womens wear/chain.jpg",
+                "price":1899
+            },
+            {
+                "product_id":44,
+                "product_name":"shoe",
+                "Imgsrc":"product-images/womens wear/shoe.jpg",
+                "price":1499
+            },
+            {
+                "product_id":45,
+                "product_name":"Slipper",
+                "Imgsrc":"product-images/womens wear/slipper.jpg",
+                "price":1340
+            },
+            {
+                "product_id":46,
+                "product_name":"Jacket",
+                "Imgsrc":"product-images/womens wear/jacket.jpg",
+                "price":4000
+            },
+            {
+                "product_id":47,
+                "product_name":"NailPolish",
+                "Imgsrc":"product-images/womens wear/nailpolish.jpg",
+                "price":159
+            },
+            {
+                "product_id":48,
+                "product_name":"HandBag",
+                "Imgsrc":"product-images/womens wear/handbag.jpg",
+                "price":3400
+            }
+        ]
+    },
+    {
+        "Filter_id":1006,
+        "Products":[
+            {
+             "product_id":49,
+                "product_name":"Samsung smart watch",
+                "Imgsrc":"product-images/Watches/samsung watch.jpg",
+                "price":56000
+            },
+            {
+                "product_id":50,
+                "product_name":"apple iwatch",
+                "Imgsrc":"product-images/Watches/apple i watch.jpg",
+                "price":46000
+            },
+            {
+                "product_id":51,
+                "product_name":"Boat smart watch",
+                "Imgsrc":"product-images/Watches/boat watch.jpg",
+                "price":6000
+            },
+            {
+                "product_id":52,
+                "product_name":"Oneplus smart watch",
+                "Imgsrc":"product-images/Watches/oneplus watch.jpg",
+                "price":4000
+            },
+            {
+                "product_id":53,
+                "product_name":"Google smart watch",
+                "Imgsrc":"product-images/Watches/google watch.jpg",
+                "price":50000
+            },
+            {
+                "product_id":54,
+                "product_name":"Noice smart watch",
+                "Imgsrc":"product-images/Watches/noice watch.jpg",
+                "price":2999
+            }
+
+            
+        ]
+
+    }
+
+]

@@ -381,11 +381,13 @@ function updateTotal(){
 
 // display checkout page
 function showcheckout(){
+    if(cart.length>0){
     document.querySelector(".home-content").style.display="none"
     document.getElementById("myproduct").style.display="none";
     document.getElementById("checkout-section").style.display="block";
     CloseCartDrawer();
     order_products()
+    }
 }
 // the click of the applictions gpay,phonepe,cod
 

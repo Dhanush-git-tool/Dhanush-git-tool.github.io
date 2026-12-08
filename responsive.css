@@ -1,0 +1,497 @@
+
+/* =========================================
+   VOLTIX RESPONSIVE CSS
+   TABLET: 1024px
+========================================= */
+
+@media (max-width: 1024px) {
+
+    /* Navbar */
+    .brand-logo {
+        width: 100px;
+    }
+
+    .navbar-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Carousel */
+    #carouselExampleIndicators img {
+        height: 350px;
+    }
+
+    /* Product grid */
+    #myproduct {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+
+    /* Checkout */
+    .checkout-Content {
+        gap: 20px;
+        padding: 20px;
+    }
+
+    #checkout-section {
+        width: 95%;
+    }
+
+    /* Footer */
+    .footer-container {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .footer-section {
+        width: 45%;
+    }
+}
+
+
+/* =========================================
+   MOBILE / TABLET: 768px
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .brand-logo {
+        width: 90px;
+    }
+
+    .navbar .container-fluid {
+        flex-wrap: wrap;
+    }
+
+    /* Preserve Bootstrap collapsed navbar */
+    .navbar-collapse {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .navbar-nav {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    /* Carousel */
+    #carouselExampleIndicators {
+        margin-top: 10px;
+    }
+
+    #carouselExampleIndicators img {
+        height: 260px;
+    }
+
+    /* Offers */
+    .flexcontainer-parent1 {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .flext-item {
+        width: 48%;
+    }
+
+    /* Page information */
+    .flexcontainer-pageinfo {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .flex-item1 {
+        width: 45%;
+    }
+
+    /* Videos */
+    .video-container {
+        flex-wrap: wrap;
+    }
+
+    .video-item {
+        flex: 1 1 45%;
+    }
+
+    /* Product grid */
+    #myproduct {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+        padding: 10px !important;
+    }
+
+    #myproduct .productcreating img {
+        height: 200px !important;
+        max-width: 100%;
+    }
+
+    #myproduct .productcreating h2 {
+        font-size: 17px !important;
+    }
+
+    #myproduct .productcreating .price-cart {
+        flex-wrap: wrap;
+    }
+
+    /* Cart drawer */
+    #cart-drawer {
+        width: min(400px, 90vw);
+        max-width: 100%;
+    }
+
+    /* Checkout */
+    #checkout-section {
+        width: 96%;
+    }
+
+    .checkout-Content {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .checkout-details-left,
+    .order-details-right {
+        width: 100%;
+        max-width: 100%;
+        flex: 1;
+    }
+
+    .checkout-header {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .checkout-header img {
+        width: 100px;
+    }
+
+    .checkout-status {
+        flex-wrap: wrap;
+    }
+
+    .shipping-option {
+        flex-direction: column;
+    }
+
+    .payment-options {
+        flex-direction: column;
+    }
+
+    /* Footer */
+    .footer-container {
+        padding: 25px 20px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE: 480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    /* Navbar */
+    .brand-logo {
+        width: 75px;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 13px;
+    }
+
+    /* Carousel */
+    #carouselExampleIndicators img {
+        height: 190px;
+    }
+
+    /* Offers */
+    .flext-item {
+        width: 100%;
+    }
+
+    /* Page information */
+    .flex-item1 {
+        width: 90%;
+    }
+
+    /* Videos */
+    .video-item {
+        flex: 1 1 100%;
+    }
+
+    /* Product grid */
+    #myproduct {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+        padding: 8px !important;
+    }
+
+    #myproduct .productcreating {
+        min-width: 0;
+    }
+
+    #myproduct .productcreating img {
+        width: 100% !important;
+        height: 150px !important;
+        object-fit: contain;
+    }
+
+    #myproduct .productcreating h2 {
+        font-size: 14px !important;
+    }
+
+    #myproduct .productcreating .price-cart {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    /* Cart drawer */
+    #cart-drawer {
+        width: 100%;
+        max-width: 100vw;
+    }
+
+    .cart-products {
+        gap: 7px;
+        padding: 8px;
+    }
+
+    .cart-product-img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .product-details h5 {
+        font-size: 14px;
+    }
+
+    .cart-product-price {
+        height: auto;
+    }
+
+    .cart-product-price p {
+        font-size: 12px;
+    }
+
+    /* Checkout */
+    #checkout-section {
+        width: 98%;
+        margin: 15px auto;
+    }
+
+    .checkout-Content {
+        padding: 10px;
+    }
+
+    .checkout-header {
+        padding: 12px;
+    }
+
+    .checkout-status {
+        font-size: 11px;
+        gap: 5px;
+    }
+
+    .progress-line {
+        width: 15px;
+    }
+
+    /* Form rows */
+    .form-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .card-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .cardoption-header {
+        flex-wrap: wrap;
+    }
+
+    .card-imes-header img {
+        width: 30px;
+    }
+
+    /* UPI */
+    .upi-app {
+        padding: 12px;
+    }
+
+    .upi-app-icons {
+        gap: 5px;
+    }
+
+    .app-div {
+        padding: 5px;
+    }
+
+    .app-icon {
+        width: 45px;
+        height: 42px;
+    }
+
+    .app-icon img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .app-div h6 {
+        font-size: 10px;
+    }
+
+    /* Cash on delivery */
+    .cod-details {
+        padding: 15px;
+    }
+
+    .cod-header {
+        grid-template-columns: 35px 1fr;
+        column-gap: 8px;
+    }
+
+    .cod-header > span {
+        font-size: 28px;
+    }
+
+    .cod-header-texts h5 {
+        font-size: 15px;
+    }
+
+    .cod-header-texts p,
+    .cod-content p {
+        font-size: 12px;
+    }
+
+    /* Order summary */
+    .order-details-right {
+        padding: 12px;
+    }
+
+    .order-container h3 {
+        font-size: 18px;
+    }
+
+    #discount-input {
+        flex-wrap: wrap;
+    }
+
+    #discount-code,
+    #apply-discount {
+        width: 100%;
+    }
+
+    #total-amount-summary {
+        font-size: 20px;
+    }
+
+    /* Order number */
+    .order-number {
+        width: 100%;
+        flex-wrap: wrap;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+
+    /* Success popup */
+    .success-popup {
+        width: 92%;
+        max-width: calc(100% - 30px);
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .success-popup img {
+        width: 180px;
+        max-width: 100%;
+    }
+
+    .success-popup h2 {
+        font-size: 21px;
+    }
+
+    .success-popup h3 {
+        font-size: 16px;
+    }
+
+    .success-popup p {
+        font-size: 13px;
+    }
+
+    .success-popup button {
+        width: 90%;
+    }
+
+    /* Footer */
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
+
+
+/* =========================================
+   EXTRA SMALL MOBILE: 360px
+========================================= */
+
+@media (max-width: 360px) {
+
+    /* Carousel */
+    #carouselExampleIndicators img {
+        height: 160px;
+    }
+
+    /* Product grid */
+    #myproduct {
+        grid-template-columns: 1fr !important;
+    }
+
+    #myproduct .productcreating img {
+        height: 200px !important;
+    }
+
+    /* Checkout status */
+    .checkout-status {
+        font-size: 10px;
+        gap: 3px;
+    }
+
+    .progress-line {
+        width: 10px;
+    }
+
+    /* UPI icons */
+    .app-icon {
+        width: 40px;
+        height: 38px;
+    }
+
+    .app-icon img {
+        width: 27px;
+        height: 27px;
+    }
+
+    /* Order summary */
+    .order-details-right {
+        padding: 10px;
+    }
+}
